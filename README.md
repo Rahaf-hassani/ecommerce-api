@@ -1,30 +1,51 @@
-# eCommerce API
+# 🛒 eCommerce API
 
-## About
+A RESTful Backend API for an eCommerce application built with **Node.js**, **Express.js**, **MongoDB Atlas**, and **Mongoose**.
 
-This is a backend API for an eCommerce application built using Node.js, Express.js, MongoDB, and Mongoose.
+## 🚀 Features
 
-The API allows users to manage products and shopping carts.
-
----
-
-## Features
-
-- Product CRUD
-- Cart CRUD
-- MongoDB Database
-- Error Handling
-- Validation
-- REST API
+- Product CRUD Operations
+- Cart CRUD Operations
+- MongoDB Atlas Integration
+- Request Validation
+- Error Handling Middleware
+- Seed Script
+- RESTful API Architecture
 
 ---
 
-## Installation
+## 📂 Project Structure
+
+```text
+ecommerce-api
+│
+├── controllers
+├── db
+├── middleware
+├── models
+├── routes
+├── seed
+├── services
+├── .env
+├── package.json
+├── server.js
+└── README.md
+```
+
+---
+
+## 🛠 Installation
 
 Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/YOUR_USERNAME/ecommerce-api.git
+```
+
+Move into the project
+
+```bash
+cd ecommerce-api
 ```
 
 Install dependencies
@@ -35,26 +56,26 @@ npm install
 
 ---
 
-## Environment Variables
+## ⚙️ Environment Variables
 
-Create a `.env` file
+Create a `.env` file in the project root.
 
 ```env
 PORT=3000
-MONGO_URI=Your MongoDB Connection String
+MONGO_URI=your_mongodb_connection_string
 ```
 
 ---
 
-## Run
-
-Development
+## ▶️ Run the Server
 
 ```bash
 npm start
 ```
 
-Seed Database
+---
+
+## 🌱 Seed the Database
 
 ```bash
 npm run seed
@@ -62,74 +83,45 @@ npm run seed
 
 ---
 
-## API Endpoints
+## 📌 API Endpoints
 
 ### Products
 
-GET
-
-```
-/products
-```
-
-POST
-
-```
-/products
-```
-
-PUT
-
-```
-/products/:id
-```
-
-DELETE
-
-```
-/products/:id
-```
-
----
+| Method | Endpoint |
+|--------|----------|
+| GET | `/products` |
+| POST | `/products` |
+| PUT | `/products/:id` |
+| DELETE | `/products/:id` |
 
 ### Carts
 
-GET
-
-```
-/carts
-```
-
-POST
-
-```
-/carts
-```
-
-PUT
-
-```
-/carts/:id
-```
-
-DELETE
-
-```
-/carts/:id
-```
+| Method | Endpoint |
+|--------|----------|
+| GET | `/carts` |
+| POST | `/carts` |
+| PUT | `/carts/:id` |
+| DELETE | `/carts/:id` |
 
 ---
 
-## Technologies
+## 🧰 Technologies Used
 
 - Node.js
 - Express.js
 - MongoDB Atlas
 - Mongoose
-- express-validator
+- Express Validator
+- Git & GitHub
 
 ---
 
-## Version
+## 👨‍💻 Author
 
-v1.0.0
+** Rahaf Hassani Mohamed Noor**
+
+---
+
+## 📌 Version
+
+**v1.0.0**
